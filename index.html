@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staal Real Estate | Logistics Warehouse & Fulfillment Centers Netherlands</title>
+    <meta name="description"
+        content="Expert tenant advisory for warehouse leasing in the Netherlands. We help international and Chinese e-commerce businesses secure logistics space and fulfillment centers.">
+    <meta name="keywords"
+        content="warehouse netherlands, logistics real estate, fulfillment center, chinese business netherlands, tenant advisory, warehouse leasing, staal real estate">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://staalre.com/">
+    <meta property="og:title" content="Staal Real Estate | Logistics Warehouse Advisory Netherlands">
+    <meta property="og:description"
+        content="Helping international and Chinese businesses secure top-tier warehouse and fulfillment space in the Netherlands.">
+    <meta property="og:image" content="https://staalre.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://staalre.com/">
+    <meta property="twitter:title" content="Staal Real Estate | Logistics Warehouse Advisory Netherlands">
+    <meta property="twitter:description"
+        content="Helping international and Chinese businesses secure top-tier warehouse and fulfillment space in the Netherlands.">
+    <meta property="twitter:image" content="https://staalre.com/og-image.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            /* Dark Mode (Default) */
+            --bg-color: #222020;
+            --text-color: #f5f5f5;
+            --text-muted: #b0b0b0;
+            --accent-color: #e6ff4b;
+            --accent-hover: #d4eb45;
+            --card-bg: #2d2b2b;
+            --nav-start: rgba(34, 32, 32, 0.85);
+
+            --font-main: 'Outfit', sans-serif;
+            --stat-card-bg1: #2a2828;
+            --stat-card-bg2: #222020;
+            --highlight-text: #ffffff;
+
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 8rem;
+
+            --container-width: 1200px;
+            --radius-sm: 4px;
+            --radius-md: 8px;
+
+            --transition-fast: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --transition-smooth: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Light Mode Variables */
+        body.light-mode {
+            /* Using #ededed as a likely interpretation of "grey (1feded)" which was likely a typo for a light grey.
+               The user wants the background to match the grey "masking" in the logo. */
+            --bg-color: #f2f2f2;
+            --text-color: #1e1c1c;
+            --text-muted: #555555;
+
+            /* Card background slightly distinct or white? */
+            --card-bg: #ffffff;
+            --nav-start: rgba(242, 242, 242, 0.95);
+
+            --stat-card-bg1: #ffffff;
+            --stat-card-bg2: #f2f2f2;
+            --highlight-text: #1e1c1c;
+
+            --accent-color: #4b58ff;
+            /* Blue Accent */
+            --accent-hover: #3a47e0;
+        }
+
+        body.light-mode .service-card {
+            border-color: rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        body.light-mode .contact-wrapper {
+            border-color: rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        body.light-mode .btn {
+            color: #ffffff;
+            border-color: #4b58ff;
+        }
+
+        body.light-mode .about-stat-card {
+            border-left: 4px solid var(--accent-color);
+        }
+
+        body.light-mode .logo span {
+            color: var(--accent-color);
+        }
+
+        /* Reset & Base */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color var(--transition-fast);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            line-height: 1.2;
+            font-weight: 600;
+        }
+
+        section {
+            padding: var(--spacing-xl) 0;
+            position: relative;
+        }
+
+        /* Layout Utilities */
+        .container {
+            width: 90%;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 var(--spacing-sm);
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .grid {
+            display: grid;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .text-accent {
+            color: var(--accent-color);
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+
+        /* Typography */
+        .headline-lg {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+            letter-spacing: -0.02em;
+        }
+
+        .headline-md {
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: var(--spacing-md);
+            letter-spacing: -0.01em;
+        }
+
+        .subheadline {
+            font-size: clamp(1.125rem, 2vw, 1.5rem);
+            color: var(--text-muted);
+            font-weight: 300;
+            max-width: 60ch;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: var(--accent-color);
+            color: var(--bg-color);
+            font-weight: 600;
+            border-radius: var(--radius-sm);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border: 1px solid var(--accent-color);
+            transition: all var(--transition-fast);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: var(--bg-color);
+            z-index: -1;
+            transition: width var(--transition-fast);
+            opacity: 0.1;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(230, 255, 75, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        /* Adjust button shadow for light mode blue accent */
+        body.light-mode .btn:hover {
+            box-shadow: 0 4px 15px rgba(75, 88, 255, 0.4);
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1.5rem 0;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            background: rgba(30, 28, 28, 0);
+            /* Start transparent */
+        }
+
+        .navbar.scrolled {
+            padding: 1rem 0;
+            background: var(--nav-start);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        body.light-mode .navbar.scrolled {
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--text-color);
+            z-index: 1001;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav-item {
+            font-size: 0.95rem;
+            font-weight: 500;
+            position: relative;
+            opacity: 0.8;
+            transition: opacity var(--transition-fast);
+        }
+
+        .nav-item:hover {
+            opacity: 1;
+            color: var(--accent-color);
+        }
+
+        .nav-item::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-color);
+            transition: width var(--transition-fast);
+        }
+
+        .nav-item:hover::after,
+        .nav-item.active::after {
+            width: 100%;
+        }
+
+        /* Theme Toggle Button */
+        .theme-toggle-btn {
+            background: none;
+            border: 1px solid transparent;
+            cursor: pointer;
+            color: var(--text-color);
+            padding: 0.5rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--transition-fast);
+            margin-left: 1rem;
+        }
+
+        .theme-toggle-btn:hover {
+            color: var(--accent-color);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        body.light-mode .theme-toggle-btn:hover {
+            background: rgba(0, 0, 0, 0.05);
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .bar {
+            width: 28px;
+            height: 2px;
+            background-color: var(--text-color);
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        #hero {
+            height: 100vh;
+            min-height: 700px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 0;
+        }
+
+        #hero-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Services / Process */
+        #services {
+            background-color: var(--bg-color);
+            /* Updated to use var for theme switch */
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: var(--spacing-lg);
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            transition: transform var(--transition-fast), border-color var(--transition-fast);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(230, 255, 75, 0.2);
+        }
+
+        body.light-mode .service-card:hover {
+            border-color: rgba(75, 88, 255, 0.2);
+        }
+
+        .service-number {
+            font-family: var(--font-main);
+            font-size: 3rem;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.05);
+            margin-bottom: 1rem;
+            transition: color var(--transition-fast), opacity var(--transition-fast);
+        }
+
+        body.light-mode .service-number {
+            color: rgba(0, 0, 0, 0.05);
+        }
+
+        .service-card:hover .service-number {
+            color: var(--accent-color);
+            opacity: 0.8;
+        }
+
+        .service-title {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        .service-desc {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: start;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+        }
+
+        .about-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: var(--radius-md);
+            filter: grayscale(100%) contrast(1.1);
+            transition: filter 0.5s ease;
+        }
+
+        body.light-mode .about-img {
+            filter: grayscale(0%);
+        }
+
+        .about-image-wrapper:hover .about-img {
+            filter: grayscale(0%) contrast(1);
+        }
+
+        .img-accent {
+            position: absolute;
+            background: var(--accent-color);
+            z-index: -1;
+        }
+
+        .about-text-group {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .about-text p {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-stat-card {
+            padding: 2rem;
+            background: linear-gradient(145deg, var(--stat-card-bg1), var(--stat-card-bg2));
+            border-left: 4px solid var(--accent-color);
+            border-radius: var(--radius-md);
+        }
+
+        .parallax-section {
+            height: 400px;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: relative;
+            margin: var(--spacing-xl) 0;
+        }
+
+        .parallax-section .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(30, 28, 28, 0.7);
+        }
+
+        body.light-mode .parallax-section .overlay {
+            background: rgba(242, 242, 242, 0.6);
+        }
+
+        .hero-bg-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('images/hero-bg-new.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.25;
+            z-index: 0;
+        }
+
+        body.light-mode .hero-bg-img {
+            opacity: 0.15;
+            filter: invert(1) grayscale(1);
+        }
+
+        .logo-img {
+            height: 90px;
+            width: auto;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        .logo-img.switching {
+            opacity: 0;
+            transform: scale(0.92);
+        }
+
+        .stat-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .stat-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .stat-label {
+            display: block;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-value {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: var(--highlight-text);
+        }
+
+        /* Contact Section */
+        #contact {
+            padding-bottom: var(--spacing-xl);
+        }
+
+        .contact-wrapper {
+            background-color: var(--card-bg);
+            padding: var(--spacing-lg) var(--spacing-md);
+            border-radius: var(--radius-md);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--accent-color);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            align-items: center;
+        }
+
+        .contact-link {
+            font-size: 1.5rem;
+            font-weight: 600;
+            padding-bottom: 5px;
+            border-bottom: 2px solid transparent;
+            transition: all var(--transition-fast);
+        }
+
+        .contact-link:hover {
+            color: var(--accent-color);
+            border-bottom-color: var(--accent-color);
+        }
+
+        .contact-sub {
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            border-color: #25D366;
+            margin-top: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #fff;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20bd5a;
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            padding: var(--spacing-md) 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        body.light-mode footer {
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        /* Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 {
+            transition-delay: 0.1s;
+        }
+
+        .reveal-delay-2 {
+            transition-delay: 0.2s;
+        }
+
+        .reveal-delay-3 {
+            transition-delay: 0.3s;
+        }
+
+        @media (max-width: 768px) {
+            .headline-lg {
+                font-size: 2.2rem;
+            }
+
+            .hero-content {
+                padding-top: 40px;
+            }
+
+            .navbar {
+                background: rgba(10, 10, 10, 0.5);
+                /* Darker background on mobile to blend logo mask */
+            }
+
+            body.light-mode .navbar {
+                background: rgba(242, 242, 242, 0.5);
+                /* Light tint for light mode */
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: 0;
+                height: 100vh;
+                width: 70%;
+                background: var(--bg-color);
+                /* use var */
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                transform: translateX(100%);
+                transition: transform 0.4s ease;
+                box-shadow: -5px 0 15px rgba(0, 0, 0, 0.5);
+            }
+
+            .nav-links.open {
+                transform: translateX(0);
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .logo-img {
+                height: 60px;
+            }
+
+            .menu-toggle.open .bar:nth-child(1) {
+                transform: rotate(45deg) translate(5px, 6px);
+            }
+
+            .menu-toggle.open .bar:nth-child(2) {
+                opacity: 0;
+            }
+
+            .menu-toggle.open .bar:nth-child(3) {
+                transform: rotate(-45deg) translate(5px, -6px);
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            /* Disable fixed background on mobile to prevent zooming issue */
+            .parallax-section {
+                background-attachment: scroll;
+            }
+
+            /* Mobile Active State for Service Cards */
+            .service-card.mobile-active {
+                border-color: rgba(230, 255, 75, 0.2);
+                transform: translateY(-5px);
+            }
+
+            body.light-mode .service-card.mobile-active {
+                border-color: rgba(75, 88, 255, 0.2);
+            }
+
+            .service-card.mobile-active .service-number {
+                color: var(--accent-color);
+                opacity: 0.8;
+            }
+        }
+
+        /* PREFERS-REDUCED-MOTION */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "Staal Real Estate",
+      "image": "https://staalre.com/logo.png",
+      "@id": "https://staalre.com",
+      "url": "https://staalre.com",
+      "telephone": "+31628363631",
+      "email": "tex@staalre.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Noord-Holland",
+        "addressCountry": "NL"
+      },
+      "areaServed": "Netherlands",
+      "knowsLanguage": ["en", "nl", "zh"],
+      "description": "Tenant advisory for warehouse leasing and logistics real estate in the Netherlands. Specializing in e-commerce and international/Chinese clients.",
+      "priceRange": "$$$$",
+      "makesOffer": {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Warehouse Leasing Advisory",
+          "description": "Helping companies find and lease logistics and fulfillment centers."
+        }
+      }
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">
+                <img src="images/staal-logo-final.png" alt="Staal Real Estate" height="90" class="logo-img"
+                    id="logoImg">
+            </a>
+            <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-item">Home</a></li>
+                <li><a href="#services" class="nav-item">Process</a></li>
+                <li><a href="#about" class="nav-item">About</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+                <li>
+                    <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark Mode">
+                        <!-- Sun Icon -->
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="display: none;">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <!-- Moon Icon -->
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero">
+        <div class="hero-bg-img"></div>
+        <canvas id="hero-canvas"></canvas>
+        <div class="container hero-content">
+            <h1 class="headline-lg reveal">Logistics & Warehouse Support<br><span class="text-accent">for
+                    E-commerce</span>
+                in the Netherlands</h1>
+            <p class="subheadline reveal reveal-delay-1">
+                Fast, detail-driven tenant advisory for international businesses. Secure the right fulfillment space on
+                the right terms.
+            </p>
+            <div class="reveal reveal-delay-2">
+                <a href="#contact" class="btn">Get in touch</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services / Process Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="headline-md">The Process</h2>
+                <p class="subheadline">A structured approach to finding your ideal warehouse.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <article class="service-card reveal reveal-delay-1">
+                    <div class="service-number">01</div>
+                    <h3 class="service-title">Requirement Intake</h3>
+                    <p class="service-desc">We start by deeply understanding your logistical needs, growth plans, and
+                        specific location requirements in the Netherlands.</p>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="service-card reveal reveal-delay-2">
+                    <div class="service-number">02</div>
+                    <h3 class="service-title">Search & Selection</h3>
+                    <p class="service-desc">Active market search resulting in a curated longlist and shortlist of
+                        properties (500–5,000 m²) that match your criteria.</p>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="service-card reveal reveal-delay-3">
+                    <div class="service-number">03</div>
+                    <h3 class="service-title">Viewings & Advice</h3>
+                    <p class="service-desc">We schedule and attend viewings with you, providing honesty on suitability,
+                        technical specs, and market conditions.</p>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="service-card reveal reveal-delay-1">
+                    <div class="service-number">04</div>
+                    <h3 class="service-title">Negotiation</h3>
+                    <p class="service-desc">Rigorous negotiation of lease terms to ensure flexibility and value,
+                        leveraging our market data and experience.</p>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="service-card reveal reveal-delay-2">
+                    <div class="service-number">05</div>
+                    <h3 class="service-title">Documentation</h3>
+                    <p class="service-desc">Full support through the lease documentation phase, ensuring every detail is
+                        correct before you sign.</p>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="service-card reveal reveal-delay-3">
+                    <div class="service-number">06</div>
+                    <h3 class="service-title">Ongoing Support</h3>
+                    <p class="service-desc">We remain your partner through the key handover and rental process, ensuring
+                        a smooth transition.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Separator -->
+    <section class="parallax-section" style="background-image: url('images/separator-bg.jpg');">
+        <div class="overlay"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image-wrapper reveal">
+                    <img src="images/about-img.jpg" alt="Warehouse Interior" class="about-img">
+                    <div class="img-accent pl"></div>
+                </div>
+                <div class="about-text-group">
+                    <div class="about-text reveal reveal-delay-1">
+                        <h2 class="headline-md">About Staal RE</h2>
+                        <p>
+                            Staal Real Estate is a boutique tenant advisory firm founded by Tex Staal. We specialize in
+                            helping e-commerce and logistics businesses from China and abroad secure warehouse space in
+                            the Netherlands' most competitive
+                            regions.
+                        </p>
+                        <p>
+                            We work with a strictly limited number of clients at a time. This allows for unmatched speed
+                            and attention to detail. Whether you need a fulfillment center near Schiphol or a
+                            distribution hub in Venlo, we help you secure the operational foundation for your business
+                            growth.
+                        </p>
+                        <p style="color: var(--highlight-text); font-weight: 500;">
+                            Focus Areas: The Netherlands (All Major Logistics Hubs).
+                        </p>
+                    </div>
+                    <div class="about-stat-card reveal reveal-delay-2">
+                        <div class="stat-item">
+                            <span class="stat-label">Clients</span>
+                            <div class="stat-value">International & Local</div>
+                        </div>
+                        <div class="stat-item" style="margin-top: 1.5rem;">
+                            <span class="stat-label">Specialization</span>
+                            <div class="stat-value">E-commerce & Logistics</div>
+                        </div>
+                        <div class="stat-item" style="margin-top: 1.5rem;">
+                            <span class="stat-label">Response Time</span>
+                            <div class="stat-value text-accent">Fast & Direct</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <!-- Extra visual detail using the extra image -->
+            <div class="reveal"
+                style="max-width: 1200px; margin: 0 auto 4rem; height: 200px; overflow: hidden; border-radius: var(--radius-md); position: relative;">
+                <img src="images/extra.jpg" alt="Detail"
+                    style="width: 100%; height: 100%; object-fit: cover; opacity: 0.6; filter: grayscale(100%);">
+            </div>
+
+            <h2 class="headline-md text-center reveal" style="text-align: center;">Let’s Find Your Space</h2>
+            <div class="contact-wrapper reveal reveal-delay-1">
+                <div class="contact-info">
+                    <div>
+                        <span class="contact-sub">Contact</span>
+                        <div style="font-size: 1.5rem; font-weight: 700;">Tex Staal</div>
+                    </div>
+
+                    <div>
+                        <a href="mailto:tex@staalre.com" class="contact-link">tex@staalre.com</a>
+                        <div class="contact-sub">Email</div>
+                    </div>
+
+                    <div>
+                        <a href="tel:+31628363631" class="contact-link">+31 6 28 36 36 31</a>
+                        <div class="contact-sub">Phone</div>
+                    </div>
+
+                    <a href="https://wa.me/31628363631" class="btn btn-whatsapp" target="_blank"
+                        rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.96.521 1.872.775 2.787.779h.003c3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.69-5.767-5.69v-.275zm-9.259 5.378c0-4.954 4.092-8.527 8.948-8.527 2.493 0 4.887 1.033 6.643 2.791 1.758 1.758 2.659 4.015 2.657 6.368 0 4.808-3.79 8.653-8.875 8.653-1.467-.001-2.909-.379-4.148-1.09l-4.706 1.234 1.258-4.576c-.84-1.344-1.777-3.052-1.777-4.853zm13.111 3.559c-.244-.122-1.442-.71-1.666-.793-.222-.08-.387-.122-.55.122-.164.244-.633.794-.775.955-.143.161-.286.182-.53.061-.244-.122-1.029-.379-1.959-1.209-.724-.645-1.213-1.444-1.355-1.691-.143-.244-.015-.376.107-.497.11-.11.244-.286.366-.429.123-.143.164-.244.246-.41.082-.163.041-.306-.02-.429-.062-.122-.551-1.328-.755-1.817-.199-.479-.402-.416-.546-.423h-.469c-.164 0-.429.061-.653.306-.225.245-.858.837-.858 2.042 0 1.205.877 2.37 1.001 2.532.122.163 1.724 2.632 4.179 3.691 1.554.672 2.149.695 3.513.513.829-.111 1.777-.857 2.062-1.684.285-.828.285-1.543.203-1.685-.081-.143-.306-.226-.55-.349z" />
+                        </svg>
+                        Message on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy;
+                <script>document.write(new Date().getFullYear())</script> Staal Real Estate. All rights reserved.
+            </p>
+            <p style="font-size: 0.8rem; opacity: 0.6;">Chamber of Commerce: 87306778 | Amsterdam, Netherlands</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Navbar Scrolled State
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        const navItems = document.querySelectorAll('.nav-item');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('open');
+            navLinks.classList.toggle('open');
+        });
+
+        // Close menu when clicking a link
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                menuToggle.classList.remove('open');
+                navLinks.classList.remove('open');
+            });
+        });
+
+        // Scroll Reveal Animation with IntersectionObserver
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            root: null,
+            threshold: 0.15,
+            rootMargin: "0px 0px -50px 0px"
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Active Navigation State
+        const sections = document.querySelectorAll('section, header');
+        const navLi = document.querySelectorAll('.nav-links li a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLi.forEach(a => {
+                a.classList.remove('active');
+                if (a.getAttribute('href').includes(current)) {
+                    a.classList.add('active');
+                }
+            });
+        });
+
+        // Hero Canvas Animation (Constellation Effect)
+        const canvas = document.getElementById('hero-canvas');
+        const ctx = canvas.getContext('2d');
+
+        // Resize Canvas
+        let width, height;
+        const resize = () => {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        };
+        window.addEventListener('resize', resize);
+        resize();
+
+        // Particles
+        const particles = [];
+        const particleCount = window.innerWidth < 768 ? 40 : 80;
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * width;
+                this.y = Math.random() * height;
+                this.vx = (Math.random() - 0.5) * 0.5;
+                this.vy = (Math.random() - 0.5) * 0.5;
+                this.size = Math.random() * 2 + 1;
+            }
+
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+
+                if (this.x < 0 || this.x > width) this.vx *= -1;
+                if (this.y < 0 || this.y > height) this.vy *= -1;
+            }
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                const isLight = document.body.classList.contains('light-mode');
+                ctx.fillStyle = isLight ? '#4b58ff' : '#e6ff4b'; // Dynamic particle color 
+                ctx.fill();
+            }
+        }
+
+        for (let i = 0; i < particleCount; i++) {
+            particles.push(new Particle());
+        }
+
+        const animate = () => {
+            ctx.clearRect(0, 0, width, height);
+
+            const isLight = document.body.classList.contains('light-mode');
+            const particleColor = isLight ? '#4b58ff' : '#e6ff4b';
+            const particleRGB = isLight ? '75, 88, 255' : '230, 255, 75';
+
+            // Update and draw particles
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].update();
+
+                // Draw particle
+                ctx.beginPath();
+                ctx.arc(particles[i].x, particles[i].y, particles[i].size, 0, Math.PI * 2);
+                ctx.fillStyle = particleColor;
+                ctx.fill();
+
+                // Draw connections
+                for (let j = i; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+
+                    if (distance < 150) {
+                        ctx.beginPath();
+                        ctx.strokeStyle = `rgba(${particleRGB}, ${1 - distance / 150 * 0.8})`; // Gradient opacity
+                        ctx.lineWidth = 0.5;
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(animate);
+        };
+
+        // Prefer reduced motion check
+        const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+        if (!mediaQuery.matches) {
+            animate();
+        } else {
+            // Static fallback if motion is reduced - just draw once
+            ctx.clearRect(0, 0, width, height);
+            // Draw a few static particles
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].draw();
+            }
+        }
+
+        // Theme Toggle Logic
+        const themeToggle = document.getElementById('themeToggle');
+        const sunIcon = document.querySelector('.sun-icon');
+        const moonIcon = document.querySelector('.moon-icon');
+        const logoImg = document.getElementById('logoImg');
+        const body = document.body;
+
+        // Assets
+        const logoDark = 'images/staal-logo-final.png';
+        const logoLight = 'images/staal-logo-light.png';
+
+        // Check local storage or preference
+        const savedTheme = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+        function applyTheme(isLight, animate = false) {
+            const targetSrc = isLight ? logoLight : logoDark;
+
+            const performSwap = () => {
+                if (isLight) {
+                    body.classList.add('light-mode');
+                    sunIcon.style.display = 'none';
+                    moonIcon.style.display = 'block';
+                } else {
+                    body.classList.remove('light-mode');
+                    sunIcon.style.display = 'block';
+                    moonIcon.style.display = 'none';
+                }
+                if (logoImg) logoImg.src = targetSrc;
+            };
+
+            if (animate && logoImg) {
+                // Fade out
+                logoImg.classList.add('switching');
+
+                setTimeout(() => {
+                    performSwap();
+                    // Fade in
+                    logoImg.classList.remove('switching');
+                }, 200);
+            } else {
+                performSwap();
+            }
+        }
+
+        // Initial Application
+        if (savedTheme === 'light') {
+            applyTheme(true);
+        } else if (savedTheme === 'dark') {
+            applyTheme(false);
+        } else if (!prefersDark) {
+            // Default check
+        } else {
+            applyTheme(false);
+        }
+
+        // Safety check if class exists (e.g. from static HTML)
+        if (body.classList.contains('light-mode')) {
+            if (logoImg) logoImg.src = logoLight;
+        }
+
+        themeToggle.addEventListener('click', () => {
+            const isLight = !body.classList.contains('light-mode'); // Toggle target
+            applyTheme(isLight, true);
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        });
+
+        // Mobile Scroll Highlighting for Process Steps
+        // Only run if device is likely mobile (touch) or small screen
+        if (window.matchMedia("(max-width: 768px)").matches) {
+            const processCards = document.querySelectorAll('.service-card');
+
+            const cardObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    // Toggle 'mobile-active' class based on visibility
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('mobile-active');
+                    } else {
+                        entry.target.classList.remove('mobile-active');
+                    }
+                });
+            }, {
+                root: null,
+                threshold: 0.6, // Trigger when 60% of element is visible
+                rootMargin: "-10% 0px -10% 0px" // Narrow the "active" zone slightly
+            });
+
+            processCards.forEach(card => cardObserver.observe(card));
+        }
+    </script>
+</body>
+
+</html>
